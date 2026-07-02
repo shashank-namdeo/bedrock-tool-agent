@@ -1,4 +1,4 @@
-# Bedrock Tool Agent
+# Bedrock Tool Agent                                     
 
 A minimal AI agent built on **Amazon Bedrock's Converse API** that can decide
 when to call real tools — live weather lookup, arithmetic, unit conversion —
@@ -7,6 +7,8 @@ instead of guessing, and loops until it has a final answer.
 This project demonstrates the core mechanic behind most production AI agents
 (function/tool calling), implemented directly against the Bedrock API with
 no extra framework, so the control flow is fully visible.
+![Demo](assets/demo.gif)
+
 
 ```
 User → Bedrock model → "I need a tool" → run tool locally →
